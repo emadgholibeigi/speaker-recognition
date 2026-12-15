@@ -10,6 +10,10 @@ This portfolio entry describes professional project experience building a speake
 
 The accompanying image is a newly created illustration to communicate the project theme. It is not a capture of the company's system and does not contain real audio, voiceprints, identities, or recognition results.
 
+![Synthetic speaker-recognition dashboard concept; not an original product screenshot](screenshots/speaker-recognition-dashboard.png)
+
+This second visual is a synthetic monitoring-panel concept. It contains no real recordings, voiceprints, identities, or recognition results.
+
 ## Scope and confidentiality
 
 - No source code, employer identity, proprietary interface, voice data, or identity information is published here.
